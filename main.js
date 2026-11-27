@@ -831,6 +831,7 @@ function renderList(targetEl, mode = "normal", view = "list", data = expenses) {
     let total = 0;
 
     let mainTotal = 0;
+    let subTotal = 0;
 
     if (view === "list") {
       const [year, month] = key.split("-");
@@ -843,6 +844,8 @@ function renderList(targetEl, mode = "normal", view = "list", data = expenses) {
         total += exp.amount || 0;
 
         if (exp.bankType !== "sub") {
+          subTotal += exp.amount || 0;
+        } else {
           mainTotal += exp.amount || 0;
         }
       });
@@ -1041,6 +1044,7 @@ function renderList(targetEl, mode = "normal", view = "list", data = expenses) {
     if (view === "list") {
       totalDiv.innerHTML = `
           <span class="main">（${escapeHTML(mainTotal.toLocaleString())}）</span>
+          <span class="sub">（${escapeHTML(subTotal.toLocaleString())}）</span>
           <span class="label1">合計：</span>${escapeHTML(total.toLocaleString())}<span class="label2"> 円</span>
 `;
     }
