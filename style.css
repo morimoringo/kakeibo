@@ -411,7 +411,7 @@ small {
   background-color: #111213;
   border-radius: 6px;
   margin-bottom: 0.2rem;
-  padding: 0.2rem 0.3rem;
+  padding: 0.2rem 0 0.2rem 0;
   width: 3.5rem;
   height: 2rem;
   font-size: 1rem;
@@ -421,7 +421,7 @@ small {
   background-color: #111213;
   border-radius: 6px;
   margin-bottom: 0.2rem;
-  padding: 0.2rem 0.3rem;
+  padding: 0.2rem 0.3rem 0.2rem 0;
   width: 3.5rem;
   height: 2rem;
   font-size: 1rem;
